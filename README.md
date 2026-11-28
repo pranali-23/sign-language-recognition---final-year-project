@@ -19,5 +19,5 @@ A real-time deep learning-based Sign Language Recognition system built using an 
 3. **Live Classification:** Displays predicted sign labels on screen with confidence thresholds.
 
 ## Team & Contributors
-* **Aditya** ([@adityaexe2398](https://github.com/adityaexe2398)) – Dataset Collection & Preprocessing, Model Training & Testing, Real-Time UI & Webcam Integration
-* **Pranali** ([@pranali-23](https://github.com)) – LSTM Model Architecture, Core Notebook Implementation
+* **Aditya** ([@adityaexe2398](https://github.com/adityaexe2398)) – LSTM Model Architecture, Core Notebook Implementation
+* **Pranali** ([@pranali-23](https://github.com)) – Dataset Collection & Preprocessing, Model Training & Testing, Real-Time UI & Webcam Integration 
